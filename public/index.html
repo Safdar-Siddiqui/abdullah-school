@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdullah Montessori & Primary School</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="logo.jpg" alt="Abdullah Montessori & Primary School Logo" class="logo-img">
+                <div class="logo-text">
+                    <span class="logo-title">ABDULLAH</span>
+                    <span class="logo-subtitle">Montessori & Primary School</span>
+                </div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#curriculum">Curriculum</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#activities">Activities</a></li>
+                <li><a href="#" onclick="openAdmissionModal(event)" class="btn btn-primary">Admissions</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-bg"></div>
+            <div class="hero-content container">
+                <div class="hero-text reveal">
+                    <div class="badge">Prep 1 to 8th Class</div>
+                    <h1>Nurturing Minds,<br>Building Futures at <span class="highlight">Abdullah</span></h1>
+                    <p>Experience world-class Montessori education blending modern learning with strong foundational
+                        values.</p>
+                    <div class="hero-buttons">
+                        <a href="#" onclick="openAdmissionModal(event)" class="btn btn-primary btn-large">Enroll Now</a>
+                        <a href="#about" class="btn btn-outline btn-large">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <!-- <div class="scroll-indicator">
+                <div class="mouse"></div>
+            </div> -->
+        </section>
+
+        <!-- About Section -->
+        <section class="about section-padding" id="about">
+            <div class="container split-layout">
+                <div class="about-image-wrapper reveal fade-right">
+                    <div class="glass-card image-card">
+                        <img src="./assets/classroom.jpg" alt="Montessori Classroom" class="about-img">
+                        <div class="floating-badge">
+                            <span class="number">10+</span>
+                            <span class="text">Years of<br>Excellence</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content reveal fade-left">
+                    <h2 class="section-title">The <span class="highlight">Montessori</span> Advantage</h2>
+                    <p class="lead">At Abdullah Montessori & Primary School, we believe that every child is a natural
+                        learner with immense potential.</p>
+                    <p>Offering education from Prep 1 through the 8th Class, our approach combines the globally
+                        acclaimed Montessori method with a robust primary curriculum. We foster independence, critical
+                        thinking, and a lifelong love for learning in a safe and nurturing environment.</p>
+                    <ul class="feature-list">
+                        <li><span class="icon">✨</span> Child-centered learning environment</li>
+                        <li><span class="icon">📚</span> Hands-on educational materials</li>
+                        <li><span class="icon">🌟</span> Experienced and caring educators</li>
+                        <li><span class="icon">🎯</span> Focus on holistic development</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curriculum Section -->
+        <section class="curriculum section-padding dark-section" id="curriculum">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Our <span class="highlight">Curriculum</span></h2>
+                    <p>A comprehensive educational journey designed for every stage of your child's development.</p>
+                </div>
+                <div class="grid-3">
+                    <div class="card reveal fade-up">
+                        <div class="card-icon">🎨</div>
+                        <h3>Early Years (Prep 1)</h3>
+                        <p>Focusing on sensory development, motor skills, and foundational concepts through play-based
+                            Montessori activities.</p>
+                    </div>
+                    <div class="card reveal fade-up delay-1">
+                        <div class="card-icon">📐</div>
+                        <h3>Primary (Class 1-5)</h3>
+                        <p>Building strong academic fundamentals in Math, Science, and Languages while developing
+                            critical thinking skills.</p>
+                    </div>
+                    <div class="card reveal fade-up delay-2">
+                        <div class="card-icon">🔬</div>
+                        <h3>Middle (Class 6-8)</h3>
+                        <p>Advanced concepts, project-based learning, and preparation for higher education with
+                            comprehensive subject knowledge.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery section-padding" id="gallery">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Campus <span class="highlight">Life</span></h2>
+                    <p>Take a glimpse into our vibrant and dynamic learning spaces.</p>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item reveal zoom-in">
+                        <img src="./assets/learning.jpg" alt="Students Learning">
+                        <div class="overlay">
+                            <span>Interactive Learning</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item reveal zoom-in delay-1">
+                        <img src="./assets/exterior.jpg" alt="School Exterior">
+                        <div class="overlay">
+                            <span>Modern Campus</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item reveal zoom-in delay-2">
+                        <img src="./assets/classroom.jpg" alt="Classroom">
+                        <div class="overlay">
+                            <span>Equipped Classrooms</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Calligraphy Section -->
+        <section class="calligraphy section-padding dark-section" id="calligraphy">
+            <div class="container split-layout">
+                <div class="calligraphy-content reveal fade-right">
+                    <h2 class="section-title">The Art of <span class="highlight">Calligraphy</span></h2>
+                    <p class="lead">Starting from Class 1, we believe handwriting is an essential form of
+                        self-expression.</p>
+                    <p>At Abdullah Montessori & Primary School, we place a special emphasis on student handwriting.
+                        Through dedicated calligraphy training integrated into our daily curriculum, students develop
+                        fine motor skills, patience, and produce beautifully crafted written materials.</p>
+                    <ul class="feature-list">
+                        <li><span class="icon">✒️</span> Proper penmanship techniques</li>
+                        <li><span class="icon">✍️</span> Focus on Urdu & English scripts</li>
+                        <li><span class="icon">🏆</span> Annual handwriting competitions</li>
+                    </ul>
+                </div>
+                <div class="about-image-wrapper reveal fade-left">
+                    <div class="glass-card image-card">
+                        <img src="./assets/calligraphy.jpg" alt="Student practicing calligraphy" class="about-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Uniform Section -->
+        <section class="uniform section-padding" id="uniform">
+            <div class="container split-layout">
+                <div class="about-image-wrapper reveal fade-right">
+                    <div class="glass-card image-card">
+                        <img src="./assets/uniform.jpg" alt="School Uniform" class="about-img">
+                    </div>
+                </div>
+                <div class="uniform-content reveal fade-left">
+                    <h2 class="section-title">Our <span class="highlight">Uniform</span></h2>
+                    <p class="lead">A sense of belonging and pride.</p>
+                    <p>Our school uniform is designed to be comfortable, practical, and instill a sense of equality and
+                        discipline among our students.</p>
+
+                    <div class="uniform-details">
+                        <div class="uniform-card">
+                            <h3><span class="icon">👦</span> Boys</h3>
+                            <ul>
+                                <li>White Shirt</li>
+                                <li>Red Pants</li>
+                                <li>Red Tie</li>
+                                <li>White Shoes (Joggers or Sneakers)</li>
+                            </ul>
+                        </div>
+                        <div class="uniform-card">
+                            <h3><span class="icon">👧</span> Girls</h3>
+                            <ul>
+                                <li>White Shalwar Kameez</li>
+                                <li>Red Collar</li>
+                                <li>Red "V-shaped" Dupatta</li>
+                                <li>White Shoes</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Activities Section -->
+        <section class="activities section-padding dark-section" id="activities">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">School <span class="highlight">Activities</span></h2>
+                    <p>Fostering unity, physical fitness, and national pride through engaging events.</p>
+                </div>
+                <div id="dynamic-activities-grid" class="grid-3">
+                    <!-- Populated dynamically from DB -->
+                    <p style="text-align:center; grid-column:1/-1;">Loading activities...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fee Management Section -->
+        <section class="section-padding" style="background: white;" id="payments">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-title">Fee <span class="highlight">Management</span></h2>
+                    <p>View your child's fee details or generate a challan for manual payment at the school office.</p>
+                    <div style="margin-top: 2rem;">
+                        <button class="btn btn-primary" onclick="openPublicFeeModal()">View Fee Details /
+                            Challan</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Public Event Gallery Modal -->
+        <div class="modal-overlay" id="eventGalleryModal">
+            <div class="modal-content glass-form" style="max-width: 800px; width:90%; padding:2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+                    <h2 id="publicGalleryTitle" style="color: var(--primary);">Event Gallery</h2>
+                    <button type="button" class="btn" onclick="closeEventGallery()"
+                        style="background:transparent; font-size:1.5rem; color:var(--text);">&times;</button>
+                </div>
+                <div id="publicGalleryGrid" class="gallery-grid"
+                    style="grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 1rem; max-height: 60vh; overflow-y: auto;">
+                    <p>Loading gallery...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Public Fee Status Modal -->
+        <div class="modal-overlay" id="paymentModal">
+            <div class="modal-content glass-form" style="max-width: 500px; width:90%; padding:2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+                    <h2 style="color: var(--primary);">Student Fee Status</h2>
+                    <button type="button" class="btn"
+                        onclick="document.getElementById('paymentModal').style.display='none'"
+                        style="background:transparent; font-size:1.5rem; color:var(--text);">&times;</button>
+                </div>
+                <form id="publicFeeCheckForm" onsubmit="checkFeeStatus(event)">
+                    <p style="font-size:0.9rem; margin-bottom:1rem; color:var(--text-muted);">Enter details to view fee
+                        history and download challan.</p>
+                    <div class="form-group">
+                        <label>Roll Number / Student ID</label>
+                        <input type="number" id="pay-roll-no" required placeholder="e.g. 101">
+                    </div>
+                    <div class="form-group">
+                        <label>Student Name (Exactly as registered)</label>
+                        <input type="text" id="pay-student-name" required placeholder="Enter Child's Name">
+                    </div>
+                    <button type="submit" class="btn btn-primary" id="btn-pay" style="width: 100%;">Search
+                        Record</button>
+                </form>
+                <div id="feeResultArea" style="margin-top: 1.5rem; display:none;">
+                    <h4 id="res-student-name"></h4>
+                    <div id="fee-history-list"
+                        style="margin-top:1rem; max-height:200px; overflow-y:auto; border-top:1px solid #eee;">
+                        <!-- Populate history here -->
+                    </div>
+                </div>
+                <div id="paymentResult" style="margin-top: 1rem; text-align:center; font-weight:500;"></div>
+            </div>
+        </div>
+
+        <!-- Hidden printable challan for public use -->
+        <div id="publicPrintableChallan" style="display:none; padding:2rem; background:white; font-family:serif;">
+            <div style="text-align: center; border-bottom: 2px solid #000; padding-bottom: 1rem; margin-bottom: 1rem;">
+                <h2 style="margin:0;">ABDULLAH MONTESSORI & PRIMARY SCHOOL</h2>
+                <p style="margin:5px 0;">Official Fee Challan</p>
+            </div>
+            <p><strong>Student:</strong> <span id="pc-name"></span> (#<span id="pc-id"></span>)</p>
+            <p><strong>Month:</strong> <span id="pc-month"></span></p>
+            <p><strong>Fee Type:</strong> <span id="pc-type"></span></p>
+            <hr>
+            <p style="font-size:1.5rem;"><strong>Payable Amount: PKR <span id="pc-amount"></span></strong></p>
+            <p style="font-size:0.8rem; margin-top:2rem;">Generated on: <span id="pc-date"></span></p>
+            <p style="margin-top:1rem; border:1px dashed #777; padding:10px;">Note: This is a computer generated
+                challan. Please pay at the school office.</p>
+        </div>
+
+        <style>
+            @media print {
+                #publicPrintableChallan {
+                    display: block !important;
+                }
+
+                main,
+                footer,
+                nav,
+                .modal-overlay {
+                    display: none !important;
+                }
+            }
+        </style>
+
+        <!-- Contact Section -->
+        <section class="contact section-padding" id="contact">
+            <div class="container split-layout">
+                <div class="admissions-content reveal fade-right">
+                    <h2 class="section-title">Get in <span class="highlight">Touch</span></h2>
+                    <p>Have questions or need to reach out to us? We'd love to hear from you.</p>
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <span class="icon">📍</span>
+                            <div>
+                                <h4>Visit Us</h4>
+                                <p>Latifabad Unit No.11, Hyderabad</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="icon">📞</span>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+92 300 123 4567</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="icon">✉️</span>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>info@abdullahschool.edu</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal fade-left">
+                    <div class="glass-card image-card"
+                        style="display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 3rem; text-align: center;">
+                        <h3 style="font-size: 1.8rem; margin-bottom: 1rem;">Ready to Join?</h3>
+                        <p style="color: var(--text-muted); margin-bottom: 2rem;">Take the first step towards a brighter
+                            future for your child.</p>
+                        <a href="#" onclick="openAdmissionModal(event)" class="btn btn-primary btn-large">Apply for
+                            Admission</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Admission Form Modal -->
+    <div id="admissionModal" class="modal-overlay">
+        <div class="modal-content glass-form">
+            <span class="close-modal" onclick="closeAdmissionModal()">&times;</span>
+            <h3>Registration of Interest</h3>
+            <form id="admissionForm" onsubmit="submitAdmissionForm(event)">
+                <div class="form-group grid-2">
+                    <input type="text" id="parent-name" placeholder="Parent's Name" required>
+                    <input type="text" id="child-name" placeholder="Child's Name" required>
+                </div>
+                <div class="form-group grid-2">
+                    <input type="number" id="age" placeholder="Child's Age" min="2" max="15" required>
+                    <input type="tel" id="phone" placeholder="Phone Number" required>
+                </div>
+                <div class="form-group">
+                    <select id="grade" required>
+                        <option value="" disabled selected>Select Grade</option>
+                        <option value="Prep 1">Prep 1</option>
+                        <option value="Prep 2">Prep 2</option>
+                        <option value="Prep 3">Prep 3</option>
+                        <option value="Class 1">Class 1</option>
+                        <option value="Class 2">Class 2</option>
+                        <option value="Class 3">Class 3</option>
+                        <option value="Class 4">Class 4</option>
+                        <option value="Class 5">Class 5</option>
+                        <option value="Class 6">Class 6</option>
+                        <option value="Class 7">Class 7</option>
+                        <option value="Class 8">Class 8</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" placeholder="Any questions or messages?" rows="4"></textarea>
+                </div>
+                <div id="formFeedback" style="display:none; margin-bottom: 1rem; font-weight: 500;"></div>
+                <button type="submit" class="btn btn-primary btn-block">Submit Application</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <div class="logo-text">
+                    <span class="logo-title" style="color: white;">ABDULLAH</span>
+                    <span class="logo-subtitle" style="color: rgba(255,255,255,0.7);">Montessori & Primary School</span>
+                </div>
+                <p>Empowering the next generation through quality education, character building, and innovative learning
+                    methodologies.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#curriculum">Curriculum</a></li>
+                    <li><a href="#activities">Activities</a></li>
+                    <li><a href="#payments">Fee Payment</a></li>
+                    <li><a href="/admin" target="_blank">Admin Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Abdullah Montessori & Primary School. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
